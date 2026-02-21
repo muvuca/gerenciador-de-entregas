@@ -210,7 +210,7 @@ class AppEntregas(ctk.CTk):
         for f in ["DINHEIRO", "CARTÃO", "PIX"]:
             self.cursor.execute(
                 "INSERT OR IGNORE INTO sugestoes VALUES (?,?)", ("pagamento", f))
-
+    
     def setup_tabela(self):
         self.tree = ttk.Treeview(self.main_frame, columns=(
             "ID", "Cliente", "Valor", "Pagamento", "Entregador", "Data/Hora", "Status"), show="headings")
