@@ -1,0 +1,12 @@
+========================================
+        COMPROVANTE DE ENTREGA
+========================================
+DATA/HORA: 19/01/2026 22:09
+----------------------------------------
+CLIENTE:    ABUIN NUNES
+VALOR:      R$ 55.00
+PAGAMENTO:  DINHEIRO
+ENTREGADOR: ENTREGADOR 1
+----------------------------------------
+       Obrigado pela preferência!
+========================================
